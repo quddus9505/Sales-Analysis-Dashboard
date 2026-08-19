@@ -48,7 +48,7 @@ A combination chart comparing monthly sales performance with order volume to ide
 
 ### Age Group vs Gender Sales
 
-A comparative analysis of sales across different age groups and genders, including Adult, Senior, and Teenager segments.
+A comparative analysis of sales across different age groups and genders.
 
 ### Gender Contribution
 
@@ -73,34 +73,47 @@ A horizontal bar chart showing the top-performing cities or regions based on sal
 
 ### Sales Channel Contribution
 
-Analysis of sales contribution across different sales channels such as Amazon, Flipkart, Myntra, and other available channels.
-
----
-
-## Dashboard Preview
-
-![Sales Analysis Dashboard](Dashboard/dashboard.png)
+Analysis of sales contribution across different sales channels and applications.
 
 ---
 
 ## Screenshots
 
-The `Screenshots` folder contains individual visualizations created during the analysis.
+### Dashboard
 
-| Screenshot | Description |
-|------------|-------------|
-| Monthly Sales vs Orders | Monthly comparison of sales and order volume |
-| Age Group vs Gender | Sales comparison across age groups and genders |
-| Order Status | Distribution of orders by status |
-| Top 10 States | Highest-performing states by sales |
-| Top 10 Cities | Highest-performing cities or regions by sales |
-| Sales Channels | Contribution of different sales channels |
+![Sales Analysis Dashboard](Screenshots/dashboard.png)
+
+The final dashboard providing an overview of the key sales analysis and visual insights.
+
+---
+
+### Monthly Sales & Orders
+
+![Monthly Sales and Orders](Screenshots/MONTHSandORDERS.png)
+
+Monthly comparison of sales amount and number of orders to identify sales trends over time.
+
+---
+
+### Sales Share by Application
+
+![Sales Share by Application](Screenshots/SHAREperAPP.png)
+
+Visualization showing the contribution of different sales applications or channels to overall sales.
+
+---
+
+### Sales Amount vs Shipping City
+
+![Sales Amount vs Shipping City](Screenshots/SUMofAMOUNTvsSHIPCITY.png)
+
+Comparison of sales amount across shipping cities to identify locations contributing most to sales.
 
 ---
 
 ## How to Use
 
-1. Download `Vrinda_Store_Data_Analysis.xlsx` from the `Dataset` folder.
+1. Download the `Vrinda_Store_Data_Analysis.xlsx` workbook.
 2. Open the workbook using **Microsoft Excel** or a compatible spreadsheet application.
 3. Navigate through the analysis and dashboard sheets.
 4. Explore the PivotTables and charts.
@@ -145,19 +158,11 @@ This project demonstrates practical skills in:
 ```text
 Sales-Analysis-Dashboard/
 │
-├── Dashboard/
-│   └── dashboard.png
-│
-├── Dataset/
-│   └── Vrinda_Store_Data_Analysis.xlsx
-│
 ├── Screenshots/
-│   ├── monthly-sales-orders.png
-│   ├── age-group-gender.png
-│   ├── order-status.png
-│   ├── top-10-states.png
-│   ├── top-10-cities.png
-│   └── sales-channels.png
+│   ├── dashboard.png
+│   ├── MONTHSandORDERS.png
+│   ├── SHAREperAPP.png
+│   └── SUMofAMOUNTvsSHIPCITY.png
 │
-├── README.md
-└── LICENSE
+├── LICENSE
+└── README.md
