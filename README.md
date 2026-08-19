@@ -2,6 +2,7 @@
 
 ![Excel](https://img.shields.io/badge/Excel-Dashboard-green)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-Analysis-blue)
+![Data Analysis](https://img.shields.io/badge/Data-Analysis-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
@@ -10,114 +11,74 @@
 
 This project presents a **Retail Sales Analysis Dashboard** created using Microsoft Excel and Google Sheets.
 
-The dashboard transforms retail sales data into meaningful visual insights to understand sales performance, customer demographics, order status, geographical performance, and sales channels.
+The dashboard transforms retail sales data into visual insights that help understand sales performance, monthly trends, sales applications, and geographical performance.
 
 The project demonstrates practical skills in **data analysis, PivotTables, data visualization, dashboard design, and business reporting**.
 
 ---
 
-## Highlights
+## Dashboard
 
-- Interactive retail sales dashboard
-- Monthly Sales vs Orders analysis
-- Customer gender and age-group analysis
-- Order status analysis
-- Top-performing states and cities by sales
-- Sales channel contribution analysis
-- PivotTable-based data analysis
-- Professional dashboard presentation
+The dashboard brings together multiple sales visualizations into a single view, making it easier to identify important trends and patterns in the data.
+
+![Sales Analysis Dashboard](Screenshots/DASHBOARD.jpeg)
 
 ---
 
-## Dataset
-
-- **File:** `Vrinda_Store_Data_Analysis.xlsx`
-- **Source:** Vrinda Store retail sales dataset
-- **Format:** Microsoft Excel
-- **Analysis:** Sales, orders, customer demographics, locations, order status, and sales channels
-
-The workbook contains the source data, analysis tables, PivotTables, charts, and dashboard used for this project.
-
----
-
-## Dashboard Features
-
-### Monthly Sales vs Orders
-
-A combination chart comparing monthly sales performance with order volume to identify trends and changes over time.
-
-### Age Group vs Gender Sales
-
-A comparative analysis of sales across different age groups and genders.
-
-### Gender Contribution
-
-A visual breakdown showing the contribution of different customer genders to overall sales.
-
-### Order Status Analysis
-
-Analysis of order distribution across different statuses, including:
-
-- Delivered
-- Cancelled
-- Returned
-- Refunded
-
-### Top 10 States by Sales
-
-A horizontal bar chart highlighting the highest-performing states based on total sales.
-
-### Top 10 Cities / Regions by Sales
-
-A horizontal bar chart showing the top-performing cities or regions based on sales.
-
-### Sales Channel Contribution
-
-Analysis of sales contribution across different sales channels and applications.
-
----
-
-## Screenshots
-
-### Dashboard
-
-![Sales Analysis Dashboard](Screenshots/dashboard.png)
-
-The final dashboard providing an overview of the key sales analysis and visual insights.
-
----
+## Key Analysis
 
 ### Monthly Sales & Orders
 
-![Monthly Sales and Orders](Screenshots/MONTHSandORDERS.png)
+This analysis compares monthly sales amounts with the number of orders to identify sales trends and changes in order volume over time.
 
-Monthly comparison of sales amount and number of orders to identify sales trends over time.
+![Monthly Sales and Orders](Screenshots/MONTHSandORDERS.png)
 
 ---
 
 ### Sales Share by Application
 
-![Sales Share by Application](Screenshots/SHAREperAPP.png)
+This visualization shows the contribution of different sales applications or channels to overall sales.
 
-Visualization showing the contribution of different sales applications or channels to overall sales.
+![Sales Share by Application](Screenshots/SHAREperAPP.png)
 
 ---
 
 ### Sales Amount vs Shipping City
 
+This analysis compares sales amounts across shipping cities to identify locations contributing significantly to overall sales.
+
 ![Sales Amount vs Shipping City](Screenshots/SUMofAMOUNTvsSHIPCITY.png)
 
-Comparison of sales amount across shipping cities to identify locations contributing most to sales.
+---
+
+## Dashboard Features
+
+- Monthly Sales vs Orders analysis
+- Sales contribution by application
+- Sales amount by shipping city
+- Visual sales performance analysis
+- Interactive dashboard presentation
+- PivotTable-based analysis
+- Charts and data visualization
+- Business-focused reporting
+
+---
+
+## Dataset
+
+The project is based on retail sales data containing information used to analyze sales performance, orders, applications, and shipping locations.
+
+The Excel workbook used for the analysis contains the source data and the calculations required to build the dashboard.
 
 ---
 
 ## How to Use
 
-1. Download the `Vrinda_Store_Data_Analysis.xlsx` workbook.
+1. Download the Excel workbook associated with this project.
 2. Open the workbook using **Microsoft Excel** or a compatible spreadsheet application.
-3. Navigate through the analysis and dashboard sheets.
-4. Explore the PivotTables and charts.
-5. Use the dashboard to understand sales trends, customer segments, order status, geographical performance, and sales channels.
+3. Explore the data and analysis sheets.
+4. Review the PivotTables and charts.
+5. Use the dashboard to understand sales trends and performance.
 
 ---
 
@@ -142,11 +103,9 @@ This project demonstrates practical skills in:
 - Data organization
 - PivotTable analysis
 - Sales performance analysis
-- Customer segmentation
-- Gender and age-group analysis
-- Geographic sales analysis
-- Order status analysis
-- Sales channel analysis
+- Monthly trend analysis
+- Sales channel/application analysis
+- Geographical sales analysis
 - Data visualization
 - Dashboard development
 - Business reporting
@@ -159,10 +118,12 @@ This project demonstrates practical skills in:
 Sales-Analysis-Dashboard/
 │
 ├── Screenshots/
-│   ├── dashboard.png
+│   ├── DASHBOARD.jpeg
 │   ├── MONTHSandORDERS.png
 │   ├── SHAREperAPP.png
-│   └── SUMofAMOUNTvsSHIPCITY.png
+│   ├── SUMofAMOUNTvsSHIPCITY.png
+│   └── dashboard.png
 │
 ├── LICENSE
-└── README.md
+├── README.md
+└── MONTHSandORDERS.png
