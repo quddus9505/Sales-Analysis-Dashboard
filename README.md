@@ -1,4 +1,4 @@
-# Sales Analysis Dashboard
+# 📊 Sales Analysis Dashboard
 
 ![Excel](https://img.shields.io/badge/Excel-Dashboard-green)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-Analysis-blue)
@@ -11,7 +11,7 @@
 
 This project presents a **Retail Sales Analysis Dashboard** created using Microsoft Excel and Google Sheets.
 
-The dashboard transforms retail sales data into visual insights that help understand sales performance, monthly trends, sales applications, and geographical performance.
+The dashboard transforms retail sales data into visual insights to understand sales performance, monthly trends, sales applications, and geographical performance.
 
 The project demonstrates practical skills in **data analysis, PivotTables, data visualization, dashboard design, and business reporting**.
 
@@ -21,8 +21,7 @@ The project demonstrates practical skills in **data analysis, PivotTables, data 
 
 The dashboard brings together multiple sales visualizations into a single view, making it easier to identify important trends and patterns in the data.
 
-![Sales Analysis Dashboard](Screenshots/DASHBOARD.jpeg)
-
+![Sales Analysis Dashboard](Images/DASHBOARD.jpeg)
 ---
 
 ## Key Analysis
@@ -31,33 +30,32 @@ The dashboard brings together multiple sales visualizations into a single view, 
 
 This analysis compares monthly sales amounts with the number of orders to identify sales trends and changes in order volume over time.
 
-![Monthly Sales and Orders](Screenshots/MONTHSandORDERS.png)
-
+![Monthly Sales and Orders](Images/MONTHLY_SALES_ORDERS.png)
 ---
 
 ### Sales Share by Application
 
 This visualization shows the contribution of different sales applications or channels to overall sales.
 
-![Sales Share by Application](Screenshots/SHAREperAPP.png)
-
+![Sales Share by Channel](Images/SHARE_PER_CHANNEL.png)
 ---
 
 ### Sales Amount vs Shipping City
 
 This analysis compares sales amounts across shipping cities to identify locations contributing significantly to overall sales.
 
-![Sales Amount vs Shipping City](Screenshots/SUMofAMOUNTvsSHIPCITY.png)
-
+![Sales Amount vs Shipping City](Images/Sales_by_City.png.png)
 ---
+
+
 
 ## Dashboard Features
 
 - Monthly Sales vs Orders analysis
 - Sales contribution by application
 - Sales amount by shipping city
+- Age group and gender analysis
 - Visual sales performance analysis
-- Interactive dashboard presentation
 - PivotTable-based analysis
 - Charts and data visualization
 - Business-focused reporting
@@ -66,19 +64,24 @@ This analysis compares sales amounts across shipping cities to identify location
 
 ## Dataset
 
-The project is based on retail sales data containing information used to analyze sales performance, orders, applications, and shipping locations.
+The project is based on a retail sales dataset containing transaction-level information used to analyze sales performance, customer demographics, orders, sales channels, products, and shipping locations.
 
-The Excel workbook used for the analysis contains the source data and the calculations required to build the dashboard.
+The raw dataset is available in the `Data` folder.
 
 ---
 
 ## How to Use
 
-1. Download the Excel workbook associated with this project.
-2. Open the workbook using **Microsoft Excel** or a compatible spreadsheet application.
-3. Explore the data and analysis sheets.
-4. Review the PivotTables and charts.
-5. Use the dashboard to understand sales trends and performance.
+1. Download the retail sales dataset from the `Data` folder.
+2. Open the interactive dashboard using the Google Sheets link below.
+3. Explore the dashboard visualizations and analysis.
+4. Review the charts to understand sales trends, customer patterns, sales channels, and geographical performance.
+
+---
+
+## 🔗 Interactive Dashboard
+
+[View Interactive Dashboard](https://docs.google.com/spreadsheets/d/1Yw6A4aoM0qUvouijB0hZ6rsz5xvOOBEQTqUUw8hJDbI/edit?usp=sharing)
 
 ---
 
@@ -105,6 +108,7 @@ This project demonstrates practical skills in:
 - Sales performance analysis
 - Monthly trend analysis
 - Sales channel/application analysis
+- Customer demographic analysis
 - Geographical sales analysis
 - Data visualization
 - Dashboard development
@@ -117,13 +121,15 @@ This project demonstrates practical skills in:
 ```text
 Sales-Analysis-Dashboard/
 │
-├── Screenshots/
-│   ├── DASHBOARD.jpeg
-│   ├── MONTHSandORDERS.png
-│   ├── SHAREperAPP.png
-│   ├── SUMofAMOUNTvsSHIPCITY.png
-│   └── dashboard.png
+├── Data/
+│   └── Retail_Sales_Data.xlsm
+│
+├── Images/
+│   ├── Dashboard.png
+│   ├── Monthly_Sales_Orders.png
+│   ├── Sales_by_Channel.png
+│   ├── Sales_by_City.png
+│   └── Age_Group_Gender_Sales.png
 │
 ├── LICENSE
-├── README.md
-└── MONTHSandORDERS.png
+└── README.md
